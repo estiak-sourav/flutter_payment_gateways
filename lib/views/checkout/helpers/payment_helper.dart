@@ -158,17 +158,17 @@ void shurjoPay() async {
         print(verifyResponse.spMessage);
       }
 
-      // if (verifyResponse.bankTrxId == null || verifyResponse.bankTrxId!.isEmpty || verifyResponse.bankTrxId == '') {
-      //
-      //   print('Something is wrong with your payment');
-      //
-      // }
-      // else {
-      //
-      //   print(verifyResponse.bankTrxId);
-      //   print(verifyResponse.message);
-      //
-      // }
+      if (verifyResponse.bankTrxId == null || verifyResponse.bankTrxId!.isEmpty || verifyResponse.bankTrxId == '') {
+
+        print('Something is wrong with your payment');
+
+      }
+      else {
+
+        print(verifyResponse.bankTrxId);
+        print(verifyResponse.message);
+
+      }
     } catch (e) {
       print(e);
     }
